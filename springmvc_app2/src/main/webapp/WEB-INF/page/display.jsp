@@ -7,6 +7,6 @@
 <title>Insert title here</title>
 </head>
 <body>
-     <h3 style="color:green;text-align:center;">${Message}</h3>
+     <h3 style="color:yellow;text-align:center;">${Message}</h3>
 </body>
 </html>
